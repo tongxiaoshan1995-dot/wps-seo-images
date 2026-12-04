@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F6FED"/>
+      <stop offset="1" stop-color="#123E9E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1060" cy="80" r="190" fill="#ffffff" opacity="0.06"/>
+  <circle cx="100" cy="570" r="240" fill="#ffffff" opacity="0.05"/>
+  <circle cx="760" cy="520" r="90" fill="#5DDFC9" opacity="0.12"/>
+  <text x="1120" y="470" text-anchor="end" font-family="Arial Black, Arial, sans-serif" font-size="280" font-weight="bold" fill="#ffffff" opacity="0.09">6</text>
+  <rect x="80" y="92" width="70" height="10" rx="5" fill="#5DDFC9"/>
+  <text x="80" y="152" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="34" fill="#9FCEFF">WPS SEO 周更系列 · 6</text>
+  <text x="600" y="264" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="52" font-weight="bold" fill="#ffffff"><tspan x="600" dy="0">WPS 演示 PPT 制作</tspan><tspan x="600" dy="64">全攻略：从空白到高完成度</tspan></text>
+  <text x="80" y="568" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" fill="#C3DAFF">2026-12-04 · 办公软件实用指南</text>
+  <text x="1120" y="568" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" fill="#C3DAFF">WPS演示 · PPT教程 · 模板</text>
+</svg>
